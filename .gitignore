@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Leftover Vite starter files kept out of the FE repo history
+src/App.tsx
+src/App.css
+src/index.css
+src/assets/
